@@ -42,3 +42,4 @@ Recommended platforms: **Vercel** or **Netlify**.
 
 If you'd like, I can provide exact DNS steps for GoDaddy once you choose the host (Vercel or Netlify).
 
+# zariyahtech-site
